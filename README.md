@@ -12,8 +12,8 @@
 * **Environmental:** Hydrologic & Watershed Analysis, LiDAR & Elevation Data
 * **Statistics:** R, Statistical Analysis, Quantitative Feature Extraction
 * **Data:** Demographic & Socioeconomic Analysis, Data Visualization
-## Story Maps
-<iframe src="https://storymaps.arcgis.com/stories/4345a38952ab4ac685d4e3568b71331f" width="100%" height="500px" frameborder="0" allowfullscreen allow="geolocation"></iframe>
+## [Story Maps](https://storymaps.arcgis.com/stories/4345a38952ab4ac685d4e3568b71331f)
+
 ## Projects
 
 ### 🌱 [Green Roof Suitability Analysis Using GIS](https://github.com/ocyber98/GIS-Data-Anayltics-Projects/tree/main/Green-Roof-Suitability)
