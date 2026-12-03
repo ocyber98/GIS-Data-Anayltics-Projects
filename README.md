@@ -14,6 +14,7 @@
 * **Data:** Demographic & Socioeconomic Analysis, Data Visualization
 
 <p align="center">
+    
 ## [Story Maps](https://storymaps.arcgis.com/stories/4345a38952ab4ac685d4e3568b71331f)
 </p>
 
